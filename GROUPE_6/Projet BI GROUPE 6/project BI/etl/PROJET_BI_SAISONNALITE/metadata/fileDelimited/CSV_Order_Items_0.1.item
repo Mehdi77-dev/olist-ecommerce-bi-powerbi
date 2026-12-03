@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_f5Wk8EPTEfGAEfZgdcq0Pw" name="CSV_Order_Items" id="_f5V94EPTEfGAEfZgdcq0Pw" dataPackage="_f5Wk8UPTEfGAEfZgdcq0Pw" Server="Localhost 127.0.0.1" FilePath="C:/Users/UltraPc/Desktop/project BI/datasets/olist_order_items_dataset.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_f5Wk8UPTEfGAEfZgdcq0Pw" name="default" dataManager="_f5Wk8EPTEfGAEfZgdcq0Pw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_f5Wk8kPTEfGAEfZgdcq0Pw" id="_T_5qsEPTEfGAEfZgdcq0Pw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk80PTEfGAEfZgdcq0Pw" label="_order_id" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk9EPTEfGAEfZgdcq0Pw" label="_order_item_id" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk9UPTEfGAEfZgdcq0Pw" label="_product_id" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk9kPTEfGAEfZgdcq0Pw" label="_seller_id" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk90PTEfGAEfZgdcq0Pw" label="_shipping_limit_date" length="19" talendType="id_Date" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk-EPTEfGAEfZgdcq0Pw" label="_price" length="6" precision="4" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_f5Wk-UPTEfGAEfZgdcq0Pw" label="_freight_value" length="5" precision="4" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

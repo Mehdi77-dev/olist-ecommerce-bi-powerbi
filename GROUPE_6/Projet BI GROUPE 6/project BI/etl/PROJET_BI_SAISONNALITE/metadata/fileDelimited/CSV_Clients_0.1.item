@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_MywpwDWJEfG3MuZaqvQdGw" name="CSV_Clients" dataPackage="_MywpwTWJEfG3MuZaqvQdGw" Server="Localhost 127.0.0.1" FilePath="C:/Users/UltraPc/Desktop/project BI/datasets/olist_customers_dataset.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" EscapeChar="&quot;\&quot;&quot;" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_MywpwTWJEfG3MuZaqvQdGw" name="default" dataManager="_MywpwDWJEfG3MuZaqvQdGw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_MywpwjWJEfG3MuZaqvQdGw" id="_m_5W8DWHEfG3MuZaqvQdGw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MywpwzWJEfG3MuZaqvQdGw" label="customer_id" length="32" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MywpxDWJEfG3MuZaqvQdGw" label="customer_unique_id" length="32" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MywpxTWJEfG3MuZaqvQdGw" label="customer_zip_code_prefix" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MywpxjWJEfG3MuZaqvQdGw" label="customer_city" length="23" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_MywpxzWJEfG3MuZaqvQdGw" label="customer_state" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

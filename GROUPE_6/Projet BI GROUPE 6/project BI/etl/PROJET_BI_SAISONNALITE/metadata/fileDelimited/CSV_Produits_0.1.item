@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_B7uVIDWREfG3MuZaqvQdGw" name="CSV_Produits" dataPackage="_B7uVITWREfG3MuZaqvQdGw" Server="Localhost 127.0.0.1" FilePath="C:/Users/UltraPc/Desktop/project BI/datasets/olist_products_dataset.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" EscapeType="CSV" EscapeChar="&quot;\&quot;&quot;" TextEnclosure="&quot;\&quot;&quot;" CsvOption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_B7uVITWREfG3MuZaqvQdGw" name="default" dataManager="_B7uVIDWREfG3MuZaqvQdGw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_B7uVIjWREfG3MuZaqvQdGw" id="_pbAN0DWPEfG3MuZaqvQdGw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVIzWREfG3MuZaqvQdGw" label="product_id" length="32" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVJDWREfG3MuZaqvQdGw" label="product_category_name" length="32" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVJTWREfG3MuZaqvQdGw" label="product_name_lenght" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVJjWREfG3MuZaqvQdGw" label="product_description_lenght" length="4" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVJzWREfG3MuZaqvQdGw" label="product_photos_qty" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVKDWREfG3MuZaqvQdGw" label="product_weight_g" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVKTWREfG3MuZaqvQdGw" label="product_length_cm" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVKjWREfG3MuZaqvQdGw" label="product_height_cm" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_B7uVKzWREfG3MuZaqvQdGw" label="product_width_cm" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

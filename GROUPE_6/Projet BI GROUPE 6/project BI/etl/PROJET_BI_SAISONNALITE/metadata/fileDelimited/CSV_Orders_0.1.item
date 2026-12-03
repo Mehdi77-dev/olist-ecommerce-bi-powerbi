@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_RT4wYEPTEfGAEfZgdcq0Pw" name="CSV_Orders" dataPackage="_RT4wYUPTEfGAEfZgdcq0Pw" Server="Localhost 127.0.0.1" FilePath="C:/Users/UltraPc/Desktop/project BI/datasets/olist_orders_dataset.csv" Encoding="US-ASCII" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Comma"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_RT4wYUPTEfGAEfZgdcq0Pw" name="default" dataManager="_RT4wYEPTEfGAEfZgdcq0Pw">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_RT5XcEPTEfGAEfZgdcq0Pw" id="_B0k_MEPSEfGAEfZgdcq0Pw" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5XcUPTEfGAEfZgdcq0Pw" label="_order_id" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5XckPTEfGAEfZgdcq0Pw" label="_customer_id" length="34" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5Xc0PTEfGAEfZgdcq0Pw" label="_order_status" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5XdEPTEfGAEfZgdcq0Pw" label="_order_purchase_timestamp" length="19" talendType="id_Date" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5XdUPTEfGAEfZgdcq0Pw" label="_order_approved_at" length="19" talendType="id_Date" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5XdkPTEfGAEfZgdcq0Pw" label="_order_delivered_carrier_date" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5Xd0PTEfGAEfZgdcq0Pw" label="_order_delivered_customer_date" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_RT5XeEPTEfGAEfZgdcq0Pw" label="_order_estimated_delivery_date" length="19" talendType="id_Date" pattern="&quot;yyyy-MM-dd HH:mm:ss&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

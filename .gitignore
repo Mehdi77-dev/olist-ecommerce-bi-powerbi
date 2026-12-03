@@ -1,0 +1,13 @@
+# Exclude full Olist datasets (~126 MB) - use datasets/sample/ or download from Kaggle
+GROUPE_6/Projet BI GROUPE 6/project BI/datasets/*.csv
+!GROUPE_6/Projet BI GROUPE 6/project BI/datasets/sample/*.csv
+
+# OS & editor clutter
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Talend local workspace / runtime artifacts
+*.log
+workspace/
+.metadata/
